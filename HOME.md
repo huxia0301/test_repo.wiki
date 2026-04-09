@@ -1,8 +1,7 @@
-<p align="left">
+<p align="center">
   <strong>Cix developer docs</strong>
 </p>
 
 <p align="left">
-  <a href="ppa-en">English guide</a> |
-  <a href="ppa-zh">指导文档</a> |
+  CIX PPA Guide<a href="CIX PPA User Manual (Open-Source Driver Edition)">English guide</a> | <a href="CIX PPA 用户手册（开源驱动版）"></a> |
 </p>
