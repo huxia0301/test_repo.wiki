@@ -1,4 +1,4 @@
-# Hardware video acceleration
+
 CIX is providing V4L2 stateful API to userspace from [kernel VPU driver](https://github.com/cixtech/cix_opensource__vpu_driver/tree/cix_mainline_dev), which has support in some applications.
 ## FFmpeg
 FFMpeg has supported V4L2 stateful decoder/encoder via decoder/encoder name v4l2m2m. You can check available decoder/encoder via command `ffmpeg -codecs|grep v4l2m2m`.
