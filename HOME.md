@@ -1,8 +1,8 @@
-<p align="center">
-  <strong>Cix Linux Opensource</strong>
+<p align="left">
+  <strong>Cix developer docs</strong>
 </p>
 
 <p align="center">
-  <a href="Home">English</a> |
-  <a href="aa">简体中文</a> |
+  <a href="ppa_zh">English guide</a> |
+  <a href="ppa_eb">指导文档</a> |
 </p>
