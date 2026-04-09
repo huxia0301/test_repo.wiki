@@ -2,7 +2,7 @@
   <strong>Cix developer docs</strong>
 </p>
 
-<p align="center">
+<p align="left">
   <a href="ppa-en">English guide</a> |
   <a href="ppa-zh">指导文档</a> |
 </p>
