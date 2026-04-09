@@ -3,6 +3,6 @@
 </p>
 
 <p align="center">
-  <a href="ppa-zh">English guide</a> |
-  <a href="ppa-en">指导文档</a> |
+  <a href="ppa-en">English guide</a> |
+  <a href="ppa-zh">指导文档</a> |
 </p>
