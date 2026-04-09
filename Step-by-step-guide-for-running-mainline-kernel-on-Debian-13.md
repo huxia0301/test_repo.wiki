@@ -1,4 +1,4 @@
-# Step by step guide for running mainline kernel on Debian 13
+
 ## Supported hardware
 Radxa Orion O6
 ## Flash latest EDK2 firmware
